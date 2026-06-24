@@ -1,0 +1,22 @@
+{
+  "name": "nexmart-ecommerce",
+  "version": "1.0.0",
+  "description": "NexMart - Full Stack Ecommerce with AI Recommendation System",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n FRONTEND,BACKEND,ML -c cyan,green,yellow --kill-others-on-fail \"npm run dev:frontend\" \"npm run dev:backend\" \"npm run dev:ml\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:ml": "cd recommender && python app.py",
+    "install:all": "cd frontend && npm install && cd ../backend && npm install",
+    "db:setup": "cd backend && node src/config/initDb.js",
+    "build": "cd frontend && npm run build",
+    "test": "node tests/test_all.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": ["ecommerce", "recommendation-system", "react", "nodejs", "flask", "mysql"],
+  "author": "NexMart Team",
+  "license": "MIT"
+}

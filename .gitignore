@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+
+# Environment files (never commit these)
+.env
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Uploads (user content)
+backend/uploads/products/*
+backend/uploads/avatars/*
+!backend/uploads/products/.gitkeep
+!backend/uploads/avatars/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python virtual environment
+venv/
+env/
+.venv/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Temporary
+tmp/
+temp/
